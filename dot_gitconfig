@@ -1,0 +1,27 @@
+# This is Git's per-user configuration file.
+[user]
+# Please adapt and uncomment the following lines:
+	name = UnbearableBear
+	email = 705453+UnbearableBear@users.noreply.github.com
+	signingkey = key::ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGn3ptX1XR4wClT6/+HcbYbqb+BYQkyyrjRHzIVXv0j6
+[pager]
+	branch = false
+[pull]
+	rebase = true
+[core]
+	ignorecase = false
+	excludesFile = ~/.gitignore
+[url "ssh://git@github.com/"]
+	insteadOf = https://github.com/
+[diff]
+    tool = vscode
+[difftool "vscode"]
+    cmd = code --wait --diff $LOCAL $REMOTE
+[rebase]
+	updateRefs = true
+[commit]
+	gpgsign = true
+[gpg]
+	format = ssh
+[tag]
+	gpgsign = true
